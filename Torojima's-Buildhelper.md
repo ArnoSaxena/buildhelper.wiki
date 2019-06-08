@@ -35,6 +35,8 @@ Grow Wand (tree sapling)
 Torch Wand (torch)
 Fill Down Wand (Gold Ingot)
 
+** wands can be reset by right click. The right click does not have to target a block.
+
 * The Sand in Water Wand can be used to fill bodies of water with sand. If a block next to water is clicked, the water will be filled with sand. Click a block next to water on top and every coordinate around it will be filled in this way.
 
 * Universal fill wand can be used to fill gaps with any block. Click on an block and the block type is noted, second click will remember the coordinate and the third click will fill every block between the second and third clicked blocks with the block of the first click.
